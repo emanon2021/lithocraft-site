@@ -25,8 +25,9 @@ section{padding:36px 0}h2{font-size:28px;margin:0 0 18px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}.card h3{margin:0 0 6px;font-size:18px;color:var(--amber)}.card p{margin:0;color:var(--muted);font-size:16px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:18px;align-items:start}.shots img{width:100%;border-radius:10px;border:1px solid var(--line)}
 .price{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px;text-align:center}.price b{font-size:40px;color:var(--amber)}
+.quote{margin:0 0 20px;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--amber);border-radius:10px;padding:24px 28px}.quote .tag{margin:0 0 8px;color:var(--amber);font-weight:700;font-size:15px;letter-spacing:.03em}.quote blockquote{margin:0 0 14px;font-size:23px;line-height:1.45;font-weight:600}.quote figcaption{color:var(--muted)}.quote figcaption b{color:var(--text)}
 footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:15px}
-@media(max-width:560px){.shots{grid-template-columns:1fr}}@media(max-width:800px){.hero{grid-template-columns:1fr}h1{font-size:34px}}
+@media(max-width:560px){.shots{grid-template-columns:1fr}}@media(max-width:800px){.hero{grid-template-columns:1fr}h1{font-size:34px}.quote{padding:20px}.quote blockquote{font-size:19px}}
 </style></head><body>
 <header><div class="wrap"><a class="brand" href="/"><img src="img/tile.png" alt="">LithoCraft</a><a href="#pricing">Pricing</a></div></header>
 <main class="wrap">
@@ -36,6 +37,9 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 <div class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9mz4609q0gwk">Get it on the Microsoft Store</a><a class="btn alt" href="#features">See what it does</a></div>
 <p style="color:var(--muted);font-size:15px;margin-top:14px">Windows 10 and 11. Free 7-day trial, no payment needed.</p></div>
 <img src="img/hero.jpg" alt="LithoCraft"></div>
+<figure class="quote"><p class="tag">WORKS WITH MAINLOG</p>
+<blockquote>&ldquo;Very nicely done and easy to use... It works seamlessly and causes no issues. Your program can be used as a good training tool for new loggers.&rdquo;</blockquote>
+<figcaption><b>John Chirico</b>, VP/Co-Owner, MainLog, Inc.</figcaption></figure>
 <section id="features"><h2>Built for the wellsite</h2><div class="grid">
 <div class="card"><h3>Faster descriptions</h3><p>Choose terms from guided lists and watch the description build. Set depth and interval, then step up or down the well.</p></div>
 <div class="card"><h3>One-step export</h3><p>Queue one description per depth and export all of them at once as import-compatible TXT files.</p></div>
